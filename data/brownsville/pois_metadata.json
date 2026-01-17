@@ -1,0 +1,31 @@
+{
+  "location": "Brownsville, Brooklyn, New York City, USA",
+  "center": [
+    40.6594,
+    -73.9126
+  ],
+  "bounds": {
+    "min_lat": 40.64,
+    "max_lat": 40.68,
+    "min_lon": -73.93,
+    "max_lon": -73.89
+  },
+  "created": "2026-01-16 21:37:19",
+  "updated": "2026-01-16",
+  "enriched": true,
+  "stats": {
+    "emergency_services": 10,
+    "community_resources": 35,
+    "places": 25233,
+    "total_resources": 1204,
+    "bodegas": 168,
+    "grocery_stores": 73,
+    "supermarkets": 9
+  },
+  "data_sources": [
+    "nyc_facilities",
+    "osm",
+    "overpass",
+    "ny_state_retail"
+  ]
+}
